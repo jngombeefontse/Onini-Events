@@ -1,0 +1,15 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="oniniIconTitle">
+  <title id="oniniIconTitle">Onini Events — icône</title>
+  <circle cx="100" cy="100" r="96" fill="#FBF6EE" stroke="#C9932A" stroke-width="2"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#B5502E" stroke-width="1"/>
+  <circle cx="80" cy="82" r="34" fill="none" stroke="#B5502E" stroke-width="9"/>
+  <circle cx="120" cy="82" r="34" fill="none" stroke="#C9932A" stroke-width="9"/>
+  <g>
+    <polygon points="55,146 64,137 73,146 64,155" fill="#C9932A"/>
+    <polygon points="80,146 89,137 98,146 89,155" fill="#B5502E"/>
+    <polygon points="105,146 114,137 123,146 114,155" fill="#1F3D2B"/>
+    <polygon points="130,146 139,137 148,146 139,155" fill="#B5502E"/>
+    <polygon points="155,146 145,137 156,146 145,155" fill="#C9932A"/>
+  </g>
+  <line x1="46" y1="164" x2="154" y2="164" stroke="#C9932A" stroke-width="1"/>
+</svg>
